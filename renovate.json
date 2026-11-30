@@ -1,0 +1,10 @@
+{
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "extends": ["config:recommended"],
+    "assignees": ["lihhammoutene-bit"],
+    "labels": ["dependencies"],
+    "commitMessagePrefix": "chore(deps):",
+    "commitMessageAction": "update",
+    "dependencyDashboard": true,
+    "dependencyDashboardTitle": "🤖 Renovate Dependency Dashboard"
+}
