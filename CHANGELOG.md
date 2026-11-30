@@ -1,3 +1,10 @@
+## [1.0.3](https://github.com/lihhammoutene-bit/norelational-databases/compare/v1.0.2...v1.0.3) (2026-11-30)
+
+
+### Bug Fixes
+
+* major  update ([79b420a](https://github.com/lihhammoutene-bit/norelational-databases/commit/79b420ac3ce94d77285d931a61a83a4e5758c3d1))
+
 ## [1.0.2](https://github.com/lihhammoutene-bit/norelational-databases/compare/v1.0.1...v1.0.2) (2026-11-30)
 
 
