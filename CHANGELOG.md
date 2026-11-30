@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/lihhammoutene-bit/norelational-databases/compare/v1.0.0...v1.0.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* patch update ([fb209b8](https://github.com/lihhammoutene-bit/norelational-databases/commit/fb209b8eae031fd292301f3cd041e6517712a1a9))
+
 # 1.0.0 (2026-11-30)
 
 
